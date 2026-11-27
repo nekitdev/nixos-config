@@ -1,8 +1,0 @@
-apiVersion: v1
-kind: Secret
-metadata:
-  name: nekit-battery-key
-  namespace: nekit
-type: Opaque
-stringData:
-  key: {{ .Values.battery.key | quote }}

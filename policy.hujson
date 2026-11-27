@@ -30,6 +30,12 @@
             "dst": ["autogroup:internet"],
             "ip": ["*"],
         },
+        // `ci` can reach `k3s` on `pi`
+        {
+            "src": ["tag:ci"],
+            "dst": ["tag:pi"],
+            "ip": ["tcp:6443"],
+        },
     ],
     "ssh": [
         // `main` can `ssh` into `pi`
@@ -66,5 +72,6 @@
         "tag:main": ["nekitdev@github"],
         "tag:phone": ["nekitdev@github"],
         "tag:node": ["nekitdev@github"],
+        "tag:ci": ["nekitdev@github"],
     },
 }

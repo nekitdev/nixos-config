@@ -1,5 +1,0 @@
-apiVersion: v2
-name: nekit
-description: nekit.dev, serve.nekit.dev, battery.nekit.dev and me.nekit.dev
-version: 0.1.0
-appVersion: "0.1.0"
