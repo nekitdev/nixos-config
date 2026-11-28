@@ -24,15 +24,7 @@ in
       ];
     };
 
-    kernelModules = [
-      "kvm-intel"
-      "rtw89_8922au_git"
-    ];
-
-    # disable power saving mode for rtw89
-    extraModprobeConfig = ''
-      options rtw89_core_git disable_ps_mode=y
-    '';
+    kernelModules = [ "kvm-intel" ];
   };
 
   hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
