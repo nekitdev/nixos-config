@@ -35,7 +35,6 @@ in
   boot = {
     initrd = {
       availableKernelModules = lib.mkForce modules;
-      systemd.enable = true;
     };
     zfs.forceImportRoot = false;
   };
