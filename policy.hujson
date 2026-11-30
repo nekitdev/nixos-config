@@ -74,4 +74,11 @@
         "tag:node": ["nekitdev@github"],
         "tag:ci": ["nekitdev@github"],
     },
+    "nodeAttrs": [
+        // enable `mullvad` on `pi`, `main`, `phone` and `node`
+        {
+            "target": ["tag:pi", "tag:main", "tag:phone", "tag:node"],
+            "attr": ["mullvad"],
+        },
+    ],
 }
